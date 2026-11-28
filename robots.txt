@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://cascaobarber.vercel.app/sitemap.xml
